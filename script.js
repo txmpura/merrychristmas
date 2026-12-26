@@ -262,7 +262,7 @@
     });
   }
   $('#openGift').onclick=()=>switchPanel(password);
-  const passcode='050525';
+  const passcode='060525';
   let pin='', failedAttempts=0;
   function updateDots() {
     [...dots.children].forEach((dot,i)=>dot.classList.toggle('filled',i<pin.length));
